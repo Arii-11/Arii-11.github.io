@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arii | Developer & Photographer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Theme Toggle -->
+  <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">MAICJEO</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#photography">Photography</a>
+      <a href="#development">Development</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Hi, I'm <span class="highlight">Fasanya Iteoluwakinti Ruth</span></h1>
+      <p class="subtitle">Frontend Developer & Professional Photographer</p>
+      <p class="tagline">I create beautiful websites and capture beautiful moments</p>
+      <div class="dual-badges">
+        <span class="badge dev-badge"><i class="fas fa-code"></i> Developer</span>
+        <span class="badge photo-badge"><i class="fas fa-camera"></i> Photographer</span>
+      </div>
+      <div class="buttons">
+        <a href="#photography" class="btn primary">View Photography</a>
+        <a href="#projects" class="btn secondary">View Projects</a>
+        <a href="https://wa.me/2349064765332" target="_blank" class="btn outline whatsapp-btn">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="dual-illustration">
+        <div class="code-icon">
+          <i class="fas fa-laptop-code"></i>
+        </div>
+        <div class="camera-icon">
+          <i class="fas fa-camera"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+      <div class="about-content">
+        <p>I'm <span class="highlight">Fasanya Iteoluwakinti Ruth (Arii)</span> - a unique blend of technical precision and creative vision. By day, I'm a frontend developer crafting clean, responsive websites. By lens, I'm a photographer capturing authentic moments and stories.</p>
+        
+        <div class="dual-skills">
+          <div class="skill-card">
+            <div class="skill-icon dev">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3>Development</h3>
+            <p>I build modern, responsive web applications using HTML, CSS, JavaScript, and React. I focus on clean code and user-centered design.</p>
+          </div>
+          
+          <div class="skill-card">
+            <div class="skill-icon photo">
+              <i class="fas fa-camera"></i>
+            </div>
+            <h3>Photography</h3>
+            <p>I specialize in portrait, event, and landscape photography. My style focuses on authentic moments and natural lighting.</p>
+          </div>
+        </div>
+        
+        <p class="philosophy">My philosophy is simple: <strong>"Great design tells a story, whether through pixels or photographs."</strong> Both disciplines require attention to detail, composition, and user experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photography Section -->
+  <section id="photography" class="section dark-section">
+    <div class="section-header">
+      <h2 class="section-title">Photography Portfolio</h2>
+      <p class="section-subtitle">Capturing moments through my lens</p>
+    </div>
+    
+    <div class="photography-grid">
+      <div class="photo-card">
+        <div class="photo-image">
+          <img src="DSC_1134.JPG" alt="Wedding Photography" loading="lazy" class="portfolio-image">
+        </div>
+        <div class="photo-info">
+          <h3>Wedding Moments</h3>
+          <p>Capturing love stories authentically</p>
+          <span class="photo-tag">Events</span>
+        </div>
+      </div>
+      
+       <div class="photo-card">
+        <div class="photo-image">
+          <img src="DSC_0014.JPG" alt="Landscape Photography" loading="lazy" class="portfolio-image">
+        </div>
+        <div class="photo-info">
+          <h3>Portrait Series</h3>
+          <p>Emotional depth in natural light</p>
+          <span class="photo-tag">Portrait</span>
+        </div> 
+      </div>
+      
+<!--       
+      <div class="photo-card">
+        <div class="photo-image">
+          <div class="image-placeholder">
+            <i class="fas fa-camera"></i>
+            <p>More photos coming soon</p>
+          </div>
+        </div>
+        <div class="photo-info">
+          <h3>Portrait Series</h3>
+          <p>Emotional depth in natural light</p>
+          <span class="photo-tag">Portrait</span>
+        </div>
+      </div>
+    </div> -->
+    <div class="photo-card">
+        <div class="photo-image">
+          <img src="IMG_2476.jpg" alt="Memories Captured">
+        </div>
+        <div class="photo-info">
+          <h3>Memories Captured</h3>
+          <p>Golden hour photography</p>
+          <span class="photo-tag">Landscape</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-footer">
+      <a href="https://wa.me/2349064765332" target="_blank" class="btn outline whatsapp-btn">
+        <i class="fab fa-whatsapp"></i> Inquire About Photography
+      </a>
+    </div>
+  </section>
+
+  <!-- Development Section -->
+  <section id="development" class="section">
+    <div class="section-header">
+      <h2 class="section-title">Development Skills</h2>
+      <p class="section-subtitle">Crafting digital experiences</p>
+    </div>
+    
+    <div class="skills-container">
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>HTML/CSS</span>
+          <span>95%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-level dev" data-level="95"></div>
+        </div>
+      </div>
+      
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>JavaScript</span>
+          <span>85%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-level dev" data-level="85"></div>
+        </div>
+      </div>
+      
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>React</span>
+          <span>80%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-level dev" data-level="80"></div>
+        </div>
+      </div>
+      
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>UI/UX Design</span>
+          <span>75%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-level dev" data-level="75"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="tools-container">
+      <h3>Tools & Technologies</h3>
+      <div class="tools-grid">
+        <div class="tool-item">
+          <i class="fab fa-html5"></i>
+          <span>HTML</span>
+        </div>
+        <div class="tool-item">
+          <i class="fab fa-css3-alt"></i>
+          <span>CSS</span>
+        </div>
+        <div class="tool-item">
+          <i class="fab fa-js"></i>
+          <span>JavaScript</span>
+        </div>
+        <div class="tool-item">
+          <i class="fab fa-react"></i>
+          <span>React</span>
+        </div>
+        <div class="tool-item">
+          <i class="fab fa-git-alt"></i>
+          <span>Git</span>
+        </div>
+        <div class="tool-item">
+          <i class="fab fa-github"></i>
+          <span>GitHub</span>
+        </div>
+        <div class="tool-item">
+          <i class="fas fa-fire"></i>
+          <span>Firebase</span>
+        </div>
+        <div class="tool-item">
+          <i class="fas fa-mobile-alt"></i>
+          <span>Responsive Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section dark-section">
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-subtitle">Where my skills come together</p>
+    
+    <div class="projects-grid">
+      <div class="project-card featured">
+        <div class="project-badge">Featured</div>
+        <div class="project-icon">
+          <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <h3>Warnify - Emergency Alert System</h3>
+        <p>A real-time emergency alert web application built with React and Firebase. Users can report emergencies and receive alerts in their area.</p>
+        <div class="project-tags">
+          <span>React</span>
+          <span>Firebase</span>
+          <span>Real-time</span>
+        </div>
+        <div class="project-links">
+          <a href="https://warnify-19.web.app" target="_blank" class="project-link">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+          <a href="https://github.com/yourusername/warnify" target="_blank" class="project-link">
+            <i class="fab fa-github"></i> Source Code
+          </a>
+        </div>
+      </div>
+      
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fas fa-camera-retro"></i>
+        </div>
+        <h3>Photography Portfolio Website</h3>
+        <p>A responsive portfolio website for a photographer client, built with HTML, CSS, and JavaScript.</p>
+        <div class="project-tags">
+          <span>HTML/CSS</span>
+          <span>JavaScript</span>
+          <span>Responsive</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
+          <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+      
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fas fa-shopping-cart"></i>
+        </div>
+        <h3>E-commerce for Creatives</h3>
+        <p>An online store for photographers to sell prints and digital downloads.</p>
+        <div class="project-tags">
+          <span>E-commerce</span>
+          <span>React</span>
+          <span>Payment API</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
+          <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Let's Create Together</h2>
+    <p class="section-subtitle">Whether you need a website or photography, I'd love to hear from you</p>
+    
+    <div class="contact-container">
+      <div class="contact-methods">
+        <div class="contact-method">
+          <div class="contact-icon whatsapp">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h3>WhatsApp</h3>
+          <p>Fastest way to reach me</p>
+          <a href="https://wa.me/2349064765332" target="_blank" class="contact-link whatsapp-link">
+            <i class="fab fa-whatsapp"></i> +234 906 476 5332
+          </a>
+          <p class="contact-note">Click to chat directly</p>
+        </div>
+        
+        <div class="contact-method">
+          <div class="contact-icon email">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>Email</h3>
+          <p>For detailed inquiries</p>
+          <a href="mercy4mealways20@email.com" class="contact-link">
+            mercy4mealways20@email.com
+          </a>
+        </div>
+        
+        <div class="contact-method">
+          <div class="contact-icon portfolio">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <h3>Portfolio</h3>
+          <p>See my latest work</p>
+          <a href="#projects" class="contact-link">
+            View Projects
+          </a>
+        </div>
+      </div>
+      
+      <div class="whatsapp-cta">
+        <h3>Quick Chat on WhatsApp</h3>
+        <p>I'm most responsive on WhatsApp. Click below to start a conversation:</p>
+        <a href="https://wa.me/2349064765332?text=Hi%20Arii!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20chat%20about..." 
+           target="_blank" 
+           class="btn primary whatsapp-btn large">
+          <i class="fab fa-whatsapp"></i> Message Me on WhatsApp
+        </a>
+        <p class="whatsapp-note">Available for freelance projects, collaborations, and photography bookings</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p>© <span id="current-year">2024</span> Fasanya Iteoluwakinti Ruth (Arii). Built with <i class="fas fa-heart"></i> and code.</p>
+      <p class="footer-tagline">Developer by day, Photographer by lens</p>
+      
+      <div class="footer-contact">
+        <a href="https://wa.me/2349064765332" target="_blank" class="footer-contact-item">
+          <i class="fab fa-whatsapp"></i> WhatsApp: +234 906 476 5332
+        </a>
+        <a href="https://warnify-19.web.app" target="_blank" class="footer-contact-item">
+          <i class="fas fa-external-link-alt"></i> My Project: Warnify
+        </a>
+      </div>
+      
+      <div class="footer-links">
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#photography"><i class="fas fa-camera"></i> Photography</a>
+        <a href="#projects"><i class="fas fa-code"></i> Projects</a>
+        <a href="#contact"><i class="fab fa-whatsapp"></i> Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/2349064765332" target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-text">Chat with me</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
